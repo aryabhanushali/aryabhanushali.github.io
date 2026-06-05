@@ -284,6 +284,16 @@
                     </button>
 
                     <button class="project-tile"
+                        data-title="HeartWatch — Cardiovascular Risk from Wearables"
+                        data-description="Follow-up to the Framingham project — predicts 10-year cardiovascular disease risk from passive Apple Watch signals (activity, sleep, heart rate, demographics) with no blood draws or clinical visits. Trains a calibrated gradient-boosting ensemble on NHANES 2011–2012 accelerometer data shaped into HealthKit features, validated with 5-fold cross-validation (AUC 0.921, Brier 0.108 after isotonic calibration). Ships three layers: a Python training pipeline, a Streamlit what-if risk calculator, and a SwiftUI + HealthKit iOS app running a 62 KB Core ML model for on-device inference."
+                        data-tech="Python · scikit-learn · gradient boosting · Core ML · SwiftUI · HealthKit · Streamlit · NHANES"
+                        data-github="https://github.com/aryabhanushali/newFramingham">
+                        <span class="tile-cat">Healthcare AI</span>
+                        <h4>HeartWatch</h4>
+                        <p>10-yr CVD risk from Apple Watch — no labs.</p>
+                    </button>
+
+                    <button class="project-tile"
                         data-title="ICU Mortality Prediction &amp; Alarm System (STAR AI)"
                         data-description="End-to-end ML pipeline predicting ICU patient mortality using high-resolution time-series data from the HiRID dataset. Incorporates uncertainty estimation, alarm-policy simulation, and fairness analysis. LightGBM ensemble with logistic-regression blending — evaluated for detection accuracy vs. alarm fatigue, reliability, interpretability, and real-world deployment considerations."
                         data-tech="Python · LightGBM · scikit-learn · Pandas · NumPy · time-series · healthcare ML"
@@ -304,22 +314,13 @@
                     </button>
 
                     <button class="project-tile"
-                        data-title="newFramingham"
-                        data-description="Follow-up to the Framingham heart disease risk project — extending the original ML pipeline with new models, features, or evaluation approaches."
-                        data-tech="Python · scikit-learn · Pandas · NumPy"
-                        data-github="https://github.com/aryabhanushali/newFramingham">
+                        data-title="Medical Records System (Java)"
+                        data-description="Java program simulating a comprehensive electronic medical records system, focused on pathology and medical history. Object-oriented design with an abstract healthRecord class and concrete subclasses for pathology and history. Handles patient attributes, calculates age and BMI, manages billing, and determines deceased status based on medical indicators."
+                        data-tech="Java · OOP · inheritance · abstract classes · method overriding · Date API"
+                        data-github="https://github.com/aryabhanushali/medicalAbstract">
                         <span class="tile-cat">Healthcare AI</span>
-                        <h4>newFramingham</h4>
-                        <p>Extended Framingham risk modeling.</p>
-                    </button>
-
-                    <button class="project-tile"
-                        data-title="Blood Flow Simulation Device (DVT Sleeve)"
-                        data-meta="Governor's Honors Program · Global Thrombosis Forum"
-                        data-description="Biomedical wearable built at GHP — Arduino, motors, and a controller simulating blood flow in the lower leg to prevent deep vein thrombosis during immobility (e.g., long flights). Mimics muscle contractions to stimulate circulation. Tested 30+ vibration configurations on limb models; modeled data projected a 40% reduction in clotting likelihood.">
-                        <span class="tile-cat">Healthcare HW</span>
-                        <h4>DVT Circulation Sleeve</h4>
-                        <p>Arduino wearable preventing blood clots.</p>
+                        <h4>Medical Records System</h4>
+                        <p>Java EMR with OOP modeling.</p>
                     </button>
 
                     <button class="project-tile"
@@ -333,13 +334,12 @@
                     </button>
 
                     <button class="project-tile"
-                        data-title="Medical Records System (Java)"
-                        data-description="Java program simulating a comprehensive electronic medical records system, focused on pathology and medical history. Object-oriented design with an abstract healthRecord class and concrete subclasses for pathology and history. Handles patient attributes, calculates age and BMI, manages billing, and determines deceased status based on medical indicators."
-                        data-tech="Java · OOP · inheritance · abstract classes · method overriding · Date API"
-                        data-github="https://github.com/aryabhanushali/medicalAbstract">
-                        <span class="tile-cat">Healthcare AI</span>
-                        <h4>Medical Records System</h4>
-                        <p>Java EMR with OOP modeling.</p>
+                        data-title="Blood Flow Simulation Device (DVT Sleeve)"
+                        data-meta="Governor's Honors Program · Global Thrombosis Forum"
+                        data-description="Biomedical wearable built at GHP — Arduino, motors, and a controller simulating blood flow in the lower leg to prevent deep vein thrombosis during immobility (e.g., long flights). Mimics muscle contractions to stimulate circulation. Tested 30+ vibration configurations on limb models; modeled data projected a 40% reduction in clotting likelihood.">
+                        <span class="tile-cat">Healthcare HW</span>
+                        <h4>DVT Circulation Sleeve</h4>
+                        <p>Arduino wearable preventing blood clots.</p>
                     </button>
                 </div>
 
@@ -414,6 +414,15 @@
                 <h3 class="panel-h3">Software &amp; Apps</h3>
                 <div class="tile-grid">
                     <button class="project-tile"
+                        data-title="This Portfolio Site"
+                        data-description="The desk you're sitting at — built from scratch with vanilla HTML, CSS, and JavaScript. Features smooth section transitions, an interactive desk scene with clickable hotspots, side-panel routing, and a fully responsive layout. Deployed on GitHub Pages, no frameworks, no build step."
+                        data-tech="HTML · CSS · vanilla JavaScript · GitHub Pages · responsive design">
+                        <span class="tile-cat">Frontend</span>
+                        <h4>This Portfolio Site</h4>
+                        <p>Vanilla JS · GitHub Pages.</p>
+                    </button>
+
+                    <button class="project-tile"
                         data-title="Atlanta Food Finder — Django Web App"
                         data-meta="Object-Oriented Programming Methods · Fall 2024"
                         data-description="Full-stack restaurant search app with Django, HTML/CSS, and JavaScript — integrated Maps API and visualizations. Prototyped and refined the UI in React.js with reusable components for improved responsiveness. Led team as Scrum Master, managing 4 sprints and daily standups with Agile practices to deliver features on schedule."
@@ -430,15 +439,6 @@
                         <span class="tile-cat">Full-stack</span>
                         <h4>Spotify Wrapped 2.0</h4>
                         <p>API + LLM chatbot for music insights.</p>
-                    </button>
-
-                    <button class="project-tile"
-                        data-title="This Portfolio Site"
-                        data-description="The desk you're sitting at — built from scratch with vanilla HTML, CSS, and JavaScript. Features smooth section transitions, an interactive desk scene with clickable hotspots, side-panel routing, and a fully responsive layout. Deployed on GitHub Pages, no frameworks, no build step."
-                        data-tech="HTML · CSS · vanilla JavaScript · GitHub Pages · responsive design">
-                        <span class="tile-cat">Frontend</span>
-                        <h4>This Portfolio Site</h4>
-                        <p>Vanilla JS · GitHub Pages.</p>
                     </button>
                 </div>
 
