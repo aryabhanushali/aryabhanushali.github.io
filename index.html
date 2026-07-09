@@ -35,7 +35,6 @@
             <li><a href="#" data-object="experience">Experience</a></li>
             <li><a href="#" data-object="laptop">Projects</a></li>
             <li><a href="#" data-object="notepad">Blog</a></li>
-            <li><a href="files/Arya_Bhanushali_Resume_2025.pdf" target="_blank" rel="noopener" class="resume-btn">Resume <i class="fas fa-arrow-up-right-from-square"></i></a></li>
         </ul>
     </nav>
 
@@ -150,7 +149,6 @@
             <button class="back-to-desk" id="panelClose" aria-label="Back to desk">
                 <i class="fas fa-arrow-left"></i> Back to desk
             </button>
-            <a href="files/Arya_Bhanushali_Resume_2025.pdf" target="_blank" rel="noopener" class="resume-btn">Resume <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
         <div class="panel-content">
 
@@ -273,17 +271,6 @@
                 <h3 class="panel-h3">Healthcare &amp; Clinical AI</h3>
                 <div class="tile-grid">
                     <button class="project-tile"
-                        data-title="Insulin Dosage Predictor"
-                        data-meta="VIP: Chronic Diseases &amp; Diabetes · Jan 2024 — Present"
-                        data-description="Time-series pipeline with feature preprocessing and an LSTM model (Adam optimizer) trained on 50+ patient datasets. Applied model evaluation techniques to achieve a 20% improvement in insulin dosage predictions, reducing hypoglycemia risk. Paired with an iOS app in Swift for patients to log meals, activity, and glucose in real time, enabling personalized dosage support."
-                        data-tech="Python · PyTorch · LSTM · Swift · iOS"
-                        data-tag="current">
-                        <span class="tile-cat">Healthcare AI</span>
-                        <h4>Insulin Dosage Predictor</h4>
-                        <p>LSTM for personalized diabetes dosage.</p>
-                    </button>
-
-                    <button class="project-tile"
                         data-title="HeartWatch — Cardiovascular Risk from Wearables"
                         data-description="Follow-up to the Framingham project — predicts 10-year cardiovascular disease risk from passive Apple Watch signals (activity, sleep, heart rate, demographics) with no blood draws or clinical visits. Trains a calibrated gradient-boosting ensemble on NHANES 2011–2012 accelerometer data shaped into HealthKit features, validated with 5-fold cross-validation (AUC 0.921, Brier 0.108 after isotonic calibration). Ships three layers: a Python training pipeline, a Streamlit what-if risk calculator, and a SwiftUI + HealthKit iOS app running a 62 KB Core ML model for on-device inference."
                         data-tech="Python · scikit-learn · gradient boosting · Core ML · SwiftUI · HealthKit · Streamlit · NHANES"
@@ -336,7 +323,8 @@
                     <button class="project-tile"
                         data-title="Blood Flow Simulation Device (DVT Sleeve)"
                         data-meta="Governor's Honors Program · Global Thrombosis Forum"
-                        data-description="Biomedical wearable built at GHP — Arduino, motors, and a controller simulating blood flow in the lower leg to prevent deep vein thrombosis during immobility (e.g., long flights). Mimics muscle contractions to stimulate circulation. Tested 30+ vibration configurations on limb models; modeled data projected a 40% reduction in clotting likelihood.">
+                        data-description="Biomedical wearable built at GHP — Arduino, motors, and a controller simulating blood flow in the lower leg to prevent deep vein thrombosis during immobility (e.g., long flights). Mimics muscle contractions to stimulate circulation. Tested 30+ vibration configurations on limb models; modeled data projected a 40% reduction in clotting likelihood."
+                        data-images="dvt-sleeve-device.jpg,dvt-sleeve-board.jpg">
                         <span class="tile-cat">Healthcare HW</span>
                         <h4>DVT Circulation Sleeve</h4>
                         <p>Arduino wearable preventing blood clots.</p>
@@ -423,19 +411,10 @@
                     </button>
 
                     <button class="project-tile"
-                        data-title="Atlanta Food Finder — Django Web App"
-                        data-meta="Object-Oriented Programming Methods · Fall 2024"
-                        data-description="Full-stack restaurant search app with Django, HTML/CSS, and JavaScript — integrated Maps API and visualizations. Prototyped and refined the UI in React.js with reusable components for improved responsiveness. Led team as Scrum Master, managing 4 sprints and daily standups with Agile practices to deliver features on schedule."
-                        data-tech="Django · HTML/CSS · JavaScript · React · Maps API · Agile">
-                        <span class="tile-cat">Full-stack</span>
-                        <h4>Atlanta Food Finder</h4>
-                        <p>Django + React + Maps API.</p>
-                    </button>
-
-                    <button class="project-tile"
                         data-title="Spotify Wrapped 2.0"
                         data-description="Collaborative team project — custom Spotify Wrapped experience pulling data from the Spotify API and using an LLM chatbot for interactive music insights. Followed an agile workflow with Git/GitHub for version control, splitting responsibilities across backend, frontend, and integration. Lets users log in, analyze listening data, and receive engaging LLM-powered summaries."
-                        data-tech="Python · Django · Spotify API · LLM · HTML/CSS · JS · SQLite · Git · agile">
+                        data-tech="Python · Django · Spotify API · LLM · HTML/CSS · JS · SQLite · Git · agile"
+                        data-github="https://github.com/aryabhanushali/SpotifyWrap">
                         <span class="tile-cat">Full-stack</span>
                         <h4>Spotify Wrapped 2.0</h4>
                         <p>API + LLM chatbot for music insights.</p>
@@ -457,7 +436,8 @@
                     <button class="project-tile"
                         data-title="Hangman Game (C)"
                         data-description="One of my earliest C projects — a console hangman with structures and file I/O. Asks for the player's name, tracks round number and score, lets the player guess letters, and saves stats to a text file. Taught me core C concepts (arrays, loops, conditionals, structs, files) and sparked my interest in interactive, game-like experiences."
-                        data-tech="C · structures · arrays · loops · file I/O">
+                        data-tech="C · structures · arrays · loops · file I/O"
+                        data-github="https://github.com/aryabhanushali/hangman">
                         <span class="tile-cat">Early</span>
                         <h4>Hangman (C)</h4>
                         <p>Console game · file I/O · my first C project.</p>
@@ -611,14 +591,7 @@
                         <div class="social-row">
                             <a href="https://github.com/aryabhanushali" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
                             <a href="https://linkedin.com/in/aryabhanushali" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                            <a href="https://www.notion.so/2d41264a1762806483f3d203da215f59?v=2d41264a17628060ac1c000cc2c5058f&source=copy_link" target="_blank" rel="noopener"><i class="fas fa-book"></i> CS Notes</a>
                             <a href="mailto:abhanushali3@gatech.edu"><i class="fas fa-envelope"></i> Email</a>
-                        </div>
-
-                        <div style="margin-top: 18px;">
-                            <a href="files/Arya_Bhanushali_Resume_2025.pdf" target="_blank" rel="noopener" class="resume-btn big">
-                                <i class="fas fa-file-pdf"></i> Download Resume
-                            </a>
                         </div>
                     </div>
                 </div>
@@ -635,6 +608,7 @@
             <p class="modal-cat" id="modalCat"></p>
             <h3 id="modalTitle"></h3>
             <p class="modal-meta" id="modalMeta"></p>
+            <div class="modal-media" id="modalMedia"></div>
             <p class="modal-description" id="modalDescription"></p>
             <div class="modal-tech" id="modalTech"></div>
             <a class="modal-github" id="modalGithub" target="_blank" rel="noopener">

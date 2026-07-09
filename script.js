@@ -91,6 +91,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const modalTitle = document.getElementById('modalTitle');
     const modalMeta = document.getElementById('modalMeta');
     const modalDesc = document.getElementById('modalDescription');
+    const modalMedia = document.getElementById('modalMedia');
     const modalTech = document.getElementById('modalTech');
     const modalGithub = document.getElementById('modalGithub');
 
@@ -101,6 +102,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const desc = tile.dataset.description || '';
         const tech = tile.dataset.tech || '';
         const github = tile.dataset.github || '';
+        const images = tile.dataset.images || '';
 
         modalCat.textContent = cat;
         modalCat.style.display = cat ? 'inline-block' : 'none';
@@ -108,6 +110,19 @@ document.addEventListener('DOMContentLoaded', function () {
         modalMeta.innerHTML = meta;
         modalMeta.style.display = meta ? 'block' : 'none';
         modalDesc.textContent = desc;
+
+        modalMedia.innerHTML = '';
+        if (images) {
+            images.split(',').forEach(src => {
+                const img = document.createElement('img');
+                img.src = src.trim();
+                img.alt = title;
+                modalMedia.appendChild(img);
+            });
+            modalMedia.style.display = 'flex';
+        } else {
+            modalMedia.style.display = 'none';
+        }
 
         modalTech.innerHTML = '';
         if (tech) {
