@@ -96,6 +96,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const modalGithub = document.getElementById('modalGithub');
 
     function openProjectModal(tile) {
+        if (tile.dataset.href) { window.location.href = tile.dataset.href; return; }
         const title = tile.dataset.title || tile.querySelector('h4')?.textContent || '';
         const cat = tile.querySelector('.tile-cat')?.textContent || '';
         const meta = tile.dataset.meta || '';
