@@ -61,12 +61,11 @@
 </nav>
 
 <header class="hero">
-  <p class="eyebrow">CS 4660/6460 Educational Technology · Team 22</p>
+  <p class="eyebrow">CS 4660/6460 Educational Technology</p>
   <h1>Socrative: Prior Knowledge Check</h1>
   <p>A short quiz before a lesson that shows teachers what students already know, and which of those ideas are wrong.</p>
   <div class="facts">
     <div><b>My role</b>Prior Knowledge feature</div>
-    <div><b>Team</b>Khoa Nguyen, Arya Bhanushali, Aiwen Zhang, Diya Kaimal, Moi Reilly</div>
   </div>
   <div class="links">
     <a class="btn" href="https://www.figma.com/proto/mL3QFavbenEtIgdEpwSwPp/Prior-Knowledge-Figma-0?node-id=3-543&amp;t=2VO3pIlJP3OiOqS4-1&amp;starting-point-node-id=3%3A543" target="_blank" rel="noopener"><i class="fas fa-play"></i> Figma prototype</a>
@@ -78,7 +77,7 @@
 
 <section id="background">
   <h2>Background &amp; Pain Points</h2>
-  <p>Socrative is a classroom tool where teachers run quizzes and polls and see results live. Our team redesigned it around three learning challenges: prior knowledge, component skills, and motivation. I took prior knowledge. Each of us built one feature, and we later merged them into one product.</p>
+  <p>Socrative is a classroom tool where teachers run quizzes and polls and see results live. The redesign covered three learning challenges: prior knowledge, component skills, and motivation. I designed the prior knowledge feature.</p>
   <p>The users are students taking the quizzes and the teachers who use the results to plan lessons.</p>
   <p>Students start a lesson already knowing something, but it can be missing, wrong, or applied in the wrong place. Socrative doesn't help with any of that. The pain points I focused on:</p>
   <ul>
@@ -90,14 +89,14 @@
 
 <section id="research">
   <h2>UX Research</h2>
-  <p>As a team we interviewed users about how they use Socrative, then showed them our storyboards. I talked to three college students.</p>
+  <p>I interviewed three college students about how they use Socrative, then showed them my storyboards.</p>
   <ul>
     <li><strong>User 1</strong> had used Socrative. She liked it as an assessment, but feedback only came at the end so it didn't stick. She liked open-ended questions because they make you write out what you know and see your own gaps.</li>
     <li><strong>User 2</strong> uses Anki and Quizlet Live. On timed math quizzes she loses points to small slips and has no way to show she understood. She likes Anki's confidence ratings.</li>
     <li><strong>User 3</strong> uses Kahoot and wishes it had open-ended questions. He thought three questions was enough and more would overwhelm.</li>
   </ul>
-  <p>We put everyone's feedback into an affinity diagram. Four themes came out: limited learning support, surface-level learning, motivation and engagement, and accessibility and inclusion. The first one is where my feature fits (&ldquo;didn't understand what they got wrong&rdquo;).</p>
-  <figure><img src="socrative/affinity-diagram.png" alt="Team affinity diagram" onerror="this.closest('figure').style.display='none'"><figcaption>Team affinity diagram</figcaption></figure>
+  <p>I put the feedback into an affinity diagram. Four themes came out: limited learning support, surface-level learning, motivation and engagement, and accessibility and inclusion. The first one is where my feature fits (&ldquo;didn't understand what they got wrong&rdquo;).</p>
+  <figure><img src="socrative/affinity-diagram.png" alt="Affinity diagram" onerror="this.closest('figure').style.display='none'"><figcaption>Affinity diagram</figcaption></figure>
   <p>What I took from it: give feedback right away, let students explain their reasoning, add confidence ratings, keep it short, and run it before a topic starts.</p>
 </section>
 
@@ -134,7 +133,7 @@
   <h3>High-fi round</h3>
   <p>I added a progress bar, an intro screen saying what to expect, and clearer confidence options. Users said knowing the length made it less stressful. They still wanted feedback on the multiple-choice answer, a pointer to which resource to read, and hints that don't give away the answer.</p>
   <h3>TA feedback</h3>
-  <p>The TAs said our three features didn't feel like one product and didn't look like Socrative. We added a Socrative launch page where the teacher picks the pre-quiz or the component-skills quiz, and matched the logo, colors, and layouts across features. They also asked how the system tells a gap from a misconception. I added a teacher dashboard that groups students into strong understanding, incomplete understanding, or possible misconception, based on their answers, explanations, and confidence. A correct answer with high confidence means strong understanding. A wrong answer with high confidence is flagged as a possible misconception. Teachers can open each student's original and revised answer.</p>
+  <p>The TAs said the prototype didn't feel like part of one product and didn't look like Socrative. I added a Socrative launch page where the teacher picks the pre-quiz, and matched the logo, colors, and layouts to Socrative. They also asked how the system tells a gap from a misconception. I added a teacher dashboard that groups students into strong understanding, incomplete understanding, or possible misconception, based on their answers, explanations, and confidence. A correct answer with high confidence means strong understanding. A wrong answer with high confidence is flagged as a possible misconception. Teachers can open each student's original and revised answer.</p>
   <p>A last tester tried to type in the answer box, which wasn't working in the prototype. Next I'd make it work and add a closing screen telling students the teacher will start the lesson.</p>
   <h3>Final prototype</h3>
   <figure><video controls preload="metadata" src="socrative/hifiprotoype.mp4" onerror="this.closest('figure').style.display='none'"></video><figcaption>Final prototype</figcaption></figure>
