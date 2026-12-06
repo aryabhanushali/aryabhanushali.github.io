@@ -116,24 +116,38 @@
 
 <section id="prototyping">
   <h2>Low &amp; Mid-Fidelity Prototyping</h2>
-  <p>I began with two storyboards: a Hollywood storyboard for the story and an interface storyboard for the screens.</p>
+
+  <h3>Iteration 1: Storyboards</h3>
+  <p>I began with two storyboards: a Hollywood storyboard for the story and an interface storyboard for the screens. I showed them to users in the first round of testing (<a href="https://drive.google.com/file/d/17EwO0D647ROkRtyb6JITaBqGp7aExEtA/view?usp=sharing" target="_blank" rel="noopener">video</a>).</p>
   <figure class="small"><img src="socrative/hollywood-storyboard.png" alt="Hollywood storyboard" onerror="this.closest('figure').style.display='none'"><figcaption>Hollywood storyboard</figcaption></figure>
   <figure class="small"><img src="socrative/interface-storyboard.png" alt="Interface storyboard" onerror="this.closest('figure').style.display='none'"><figcaption>Interface storyboard</figcaption></figure>
-  <p>In the first round of testing (<a href="https://drive.google.com/file/d/17EwO0D647ROkRtyb6JITaBqGp7aExEtA/view?usp=sharing" target="_blank" rel="noopener">video</a>), users liked the personal question and the mix of question types. They wanted to know how long the quiz was, wanted resources on the feedback page, and wanted more detail on the teacher dashboard.</p>
-  <p>Next I built a clickable HTML prototype and screen-recorded three students going through it.</p>
+  <p><strong>Feedback:</strong> Users liked the personal-connection question, thought three questions was a good length, and liked the mix of connection, multiple-choice, and open-ended questions. They had no way to tell how many questions were left or how long the quiz was, wanted learning resources on the feedback page, and wanted the teacher dashboard to show more.</p>
+  <p><strong>What I changed:</strong> I built these into a clickable HTML prototype.</p>
+
+  <h3>Iteration 2: Mid-fi HTML prototype</h3>
+  <p>I screen-recorded three students going through the prototype.</p>
   <figure><video controls preload="metadata" src="socrative/midfiprotoype.mp4" onerror="this.closest('figure').style.display='none'"></video><figcaption>Mid-fi prototype</figcaption></figure>
   <blockquote>&ldquo;I like that it tells me what I understood correctly before explaining what I got wrong.&rdquo;</blockquote>
-  <p>After this round I separated the student and teacher views, added a confidence rating to the written answer, and kept the feedback visible while students revise.</p>
+  <p><strong>Feedback:</strong> Users liked the feedback that starts with what they got right, the extra resources, and the teacher dashboard. One was confused about why a student could open the teacher dashboard. They wanted a confidence rating on the written answer too, and wanted to see the feedback again while revising. They also weren't sure what to do after the feedback. Some wanted immediate feedback on the multiple-choice question and others didn't.</p>
+  <p><strong>What I changed:</strong> I separated the student and teacher views, added a confidence rating to the written answer, and kept the feedback visible during revision.</p>
 </section>
 
 <section id="testing">
   <h2>User Testing &amp; Final Prototype</h2>
-  <p>I moved to Figma and added a progress bar, an intro screen, and clearer confidence options (<a href="https://www.figma.com/design/mL3QFavbenEtIgdEpwSwPp/Prior-Knowledge-Figma-0?node-id=0-1&amp;t=2Z3yjHm3ghcfuMFr-0" target="_blank" rel="noopener">first high-fi iteration</a>). Users said knowing how long it would take made it feel less stressful. They still wanted feedback on the multiple-choice answer, a pointer to which resource to read, and hints that don't give away the answer.</p>
-  <p>The TAs said our features didn't feel like one product and didn't look like Socrative, so I added a Socrative launch page and matched its logo, colors, and layout. They also asked how the system would tell a gap from a misconception. I answered that with the teacher dashboard, which groups students into strong understanding, incomplete understanding, or possible misconception based on their answers and confidence. A wrong answer with high confidence gets flagged as a possible misconception.</p>
+
+  <h3>Iteration 3: First high-fi</h3>
+  <p>I moved to Figma and added a progress bar, an intro screen explaining what to expect, and clearer confidence options (<a href="https://www.figma.com/design/mL3QFavbenEtIgdEpwSwPp/Prior-Knowledge-Figma-0?node-id=0-1&amp;t=2Z3yjHm3ghcfuMFr-0" target="_blank" rel="noopener">first high-fi iteration</a>).</p>
+  <p><strong>Feedback:</strong> Users said knowing how long it would take made it less stressful, and they liked seeing how much was left. The confidence options were easy to understand, and the feedback showed what they understood and not only what they got wrong. They wanted feedback on the multiple-choice answer too, a pointer to which resource to read, and hints that don't give the answer away.</p>
+  <p><strong>What I changed:</strong> I made the feedback more personalized and the hints more guiding.</p>
+
+  <h3>Iteration 4: Final prototype</h3>
+  <p><strong>Feedback:</strong> The TAs said our features didn't feel like one product and didn't look like Socrative. They also asked how the system would tell a knowledge gap from a misconception, and suggested adding a confidence rating to the conceptual question. Other testers found it easy to navigate and liked the confidence ratings and the chance to revise. One thought there was a lot of text on a screen, and another tried typing into an answer box that wasn't functional in the prototype.</p>
+  <p><strong>What I changed:</strong> I added a Socrative launch page and matched its logo, colors, and layout. I built the teacher dashboard, which groups students into strong understanding, incomplete understanding, or possible misconception based on their answers and confidence. A wrong answer with high confidence gets flagged as a possible misconception.</p>
   <figure><video controls preload="metadata" src="socrative/hifiprotoype.mp4" onerror="this.closest('figure').style.display='none'"></video><figcaption>Final prototype</figcaption></figure>
   <div class="links" style="justify-content:flex-start">
     <a class="btn" href="https://www.figma.com/proto/4pDbtlfx5TLGc4MhVM8cNQ/Full-Figma-0-Design?node-id=2250-508&amp;t=N55zv63Pv2u9vKb8-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=2250%3A508&amp;show-proto-sidebar=1" target="_blank" rel="noopener"><i class="fas fa-play"></i> Try the prototype</a>
   </div>
+
   <h3>Next steps</h3>
   <p>If I had more time, I'd involve teachers and test the dashboard to see whether it actually helps them identify misconceptions and knowledge gaps.</p>
 </section>
