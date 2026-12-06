@@ -78,13 +78,12 @@
 
 <section id="background">
   <h2>Background &amp; Pain Points</h2>
-  <p>Socrative is a classroom tool where teachers run quizzes and polls and see results live. The redesign covered three learning challenges: prior knowledge, component skills, and motivation. I designed the prior knowledge feature.</p>
-  <p>The users are students taking the quizzes and the teachers who use the results to plan lessons.</p>
-  <p>Students start a lesson already knowing something, but it can be missing, wrong, or applied in the wrong place. Socrative doesn't help with any of that. The pain points I focused on:</p>
+  <p>Socrative lets teachers run quizzes and see results live. Our class redesigned it around three challenges: prior knowledge, component skills, and motivation. I designed the prior knowledge feature for students taking quizzes and the teachers who plan lessons from the results.</p>
+  <p>Pain points:</p>
   <ul>
     <li>It never asks students to connect a new topic to what they already know.</li>
-    <li>Teachers can't tell a knowledge gap from a misconception, and the two need different fixes.</li>
-    <li>Students can't easily learn from feedback or revise an answer.</li>
+    <li>Teachers can't tell a knowledge gap from a misconception.</li>
+    <li>Students can't learn from feedback or revise an answer.</li>
   </ul>
 </section>
 
@@ -92,56 +91,47 @@
   <h2>UX Research</h2>
   <p>I interviewed three college students about how they use Socrative, then showed them my storyboards.</p>
   <ul>
-    <li><strong>User 1</strong> had used Socrative. She liked it as an assessment, but feedback only came at the end so it didn't stick. She liked open-ended questions because they make you write out what you know and see your own gaps.</li>
-    <li><strong>User 2</strong> uses Anki and Quizlet Live. On timed math quizzes she loses points to small slips and has no way to show she understood. She likes Anki's confidence ratings.</li>
-    <li><strong>User 3</strong> uses Kahoot and wishes it had open-ended questions. He thought three questions was enough and more would overwhelm.</li>
+    <li>User 1 liked it as an assessment, but feedback came too late to stick. She liked open-ended questions because they show you your own gaps.</li>
+    <li>User 2 loses points on timed quizzes to small slips and can't explain her thinking. She likes Anki's confidence ratings.</li>
+    <li>User 3 wished Kahoot had open-ended questions and thought three questions was enough.</li>
   </ul>
-  <p>I put the feedback into an affinity diagram. Four themes came out: limited learning support, surface-level learning, motivation and engagement, and accessibility and inclusion. The first one is where my feature fits (&ldquo;didn't understand what they got wrong&rdquo;).</p>
+  <p>The affinity diagram grouped feedback into limited learning support, surface-level learning, motivation, and accessibility. My feature falls under the first (&ldquo;didn't understand what they got wrong&rdquo;).</p>
   <figure><img src="socrative/affinity-diagram.png" alt="Affinity diagram" onerror="this.closest('figure').style.display='none'"><figcaption>Affinity diagram</figcaption></figure>
-  <p>What I took from it: give feedback right away, let students explain their reasoning, add confidence ratings, keep it short, and run it before a topic starts.</p>
+  <p>Takeaways: immediate feedback, a way to explain reasoning, confidence ratings, a short quiz, and use it before a topic starts.</p>
 </section>
 
 <section id="inspirations">
   <h2>Design Inspirations</h2>
-  <p>The main theory is Piaget's constructivism. Students have schemas, which are the mental frameworks for what they know. They assimilate new information that fits, and accommodate when something conflicts with what they believe.</p>
+  <p>Piaget's constructivism: students have schemas (what they already know), assimilate information that fits, and accommodate when it conflicts.</p>
   <ul>
-    <li>A personal-connection question comes first to activate those schemas.</li>
-    <li>A multiple-choice question checks factual knowledge and an open-ended one checks conceptual knowledge. Both get a confidence rating. A confident wrong answer points to a misconception, and an unsure one points to a gap.</li>
-    <li>Feedback follows the &ldquo;what you understood / what to reconsider&rdquo; format, with a counterexample. Then students revise their answer, which pushes them to accommodate.</li>
-    <li>From Mayer and Nielsen: one step per screen with a progress bar, and the question and explanation box on the same screen so students don't have to remember their answer.</li>
-    <li>On the teacher dashboard, similar students are grouped under text labels, not color alone.</li>
+    <li>A personal-connection question first, to activate schemas.</li>
+    <li>A multiple-choice and an open-ended question, each with a confidence rating. A confident wrong answer suggests a misconception, an unsure one a gap.</li>
+    <li>Feedback that says what the student understood and what to reconsider, then a chance to revise (accommodation).</li>
+    <li>Mayer's segmenting and Nielsen's recognition over recall: one step per screen with a progress bar, question and explanation together.</li>
   </ul>
 </section>
 
 <section id="prototyping">
   <h2>Low &amp; Mid-Fidelity Prototyping</h2>
-  <h3>Storyboards</h3>
-  <p>I started with a Hollywood storyboard for the story around the feature and an interface storyboard for the screens.</p>
+  <p>I started with a Hollywood storyboard and an interface storyboard.</p>
   <figure class="small"><img src="socrative/hollywood-storyboard.png" alt="Hollywood storyboard" onerror="this.closest('figure').style.display='none'"><figcaption>Hollywood storyboard</figcaption></figure>
   <figure class="small"><img src="socrative/interface-storyboard.png" alt="Interface storyboard" onerror="this.closest('figure').style.display='none'"><figcaption>Interface storyboard</figcaption></figure>
-  <p>I showed these to users in the first round of testing (<a href="https://drive.google.com/file/d/17EwO0D647ROkRtyb6JITaBqGp7aExEtA/view?usp=sharing" target="_blank" rel="noopener">video</a>). They liked the personal question and the mix of factual and conceptual questions, and thought three questions was a good length. They didn't know how many questions were left or how long it would take, wanted learning resources on the feedback page, and wanted more detail on the teacher dashboard.</p>
-
-  <h3>Mid-fi HTML prototype</h3>
-  <p>I built a clickable HTML prototype with those changes and screen-recorded three college students using it.</p>
+  <p>In the first round of testing (<a href="https://drive.google.com/file/d/17EwO0D647ROkRtyb6JITaBqGp7aExEtA/view?usp=sharing" target="_blank" rel="noopener">video</a>), users liked the personal question and the mix of question types. They wanted to know how long the quiz was, wanted resources on the feedback page, and wanted more on the teacher dashboard.</p>
+  <p>I then built a clickable HTML prototype and screen-recorded three students using it.</p>
   <figure><video controls preload="metadata" src="socrative/midfiprotoype.mp4" onerror="this.closest('figure').style.display='none'"></video><figcaption>Mid-fi prototype</figcaption></figure>
   <blockquote>&ldquo;I like that it tells me what I understood correctly before explaining what I got wrong.&rdquo;</blockquote>
-  <p>They also found problems. Students could open the teacher dashboard, so I split the student and teacher views. They wanted a confidence rating on the written answer too, and wanted the feedback still visible while revising. Some people wanted immediate feedback on the multiple-choice question and others didn't, so that needs more testing.</p>
+  <p>Changes from that round: separate student and teacher views, confidence ratings on the written answer, and feedback visible while revising.</p>
 </section>
 
 <section id="testing">
   <h2>User Testing &amp; Final Prototype</h2>
-  <p>I moved to Figma and tested again.</p>
-  <h3>High-fi round</h3>
-  <p>I added a progress bar, an intro screen saying what to expect, and clearer confidence options. Users said knowing the length made it less stressful. They still wanted feedback on the multiple-choice answer, a pointer to which resource to read, and hints that don't give away the answer.</p>
-  <h3>TA feedback</h3>
-  <p>The TAs said the prototype didn't feel like part of one product and didn't look like Socrative. I added a Socrative launch page where the teacher picks the pre-quiz, and matched the logo, colors, and layouts to Socrative. They also asked how the system tells a gap from a misconception. I added a teacher dashboard that groups students into strong understanding, incomplete understanding, or possible misconception, based on their answers, explanations, and confidence. A correct answer with high confidence means strong understanding. A wrong answer with high confidence is flagged as a possible misconception. Teachers can open each student's original and revised answer.</p>
-  <p>A last tester tried to type in the answer box, which wasn't working in the prototype. Next I'd make it work and add a closing screen telling students the teacher will start the lesson.</p>
-  <h3>Final prototype</h3>
+  <p>In Figma I added a progress bar, an intro screen, and clearer confidence options. Users said knowing the length made it less stressful. They still wanted feedback on the multiple-choice answer, a pointer to the right resource, and hints that don't give away the answer.</p>
+  <p>The TAs said the features didn't feel like one product and didn't look like Socrative, so I added a Socrative launch page and matched its logo, colors, and layouts. They also asked how the system tells a gap from a misconception. The teacher dashboard now groups students as strong understanding, incomplete understanding, or possible misconception, using answers and confidence. A wrong answer with high confidence is flagged as a possible misconception.</p>
   <figure><video controls preload="metadata" src="socrative/hifiprotoype.mp4" onerror="this.closest('figure').style.display='none'"></video><figcaption>Final prototype</figcaption></figure>
   <div class="links" style="justify-content:flex-start">
     <a class="btn" href="https://www.figma.com/proto/mL3QFavbenEtIgdEpwSwPp/Prior-Knowledge-Figma-0?node-id=3-543&amp;t=2VO3pIlJP3OiOqS4-1&amp;starting-point-node-id=3%3A543" target="_blank" rel="noopener"><i class="fas fa-play"></i> Try the prototype</a>
   </div>
-  <p style="margin-top:18px">If I kept going, I'd test the dashboard with real teachers to see if the three categories help them plan a lesson.</p>
+  <p style="margin-top:18px">Next, I'd test the dashboard with real teachers.</p>
 </section>
 
 </main>
