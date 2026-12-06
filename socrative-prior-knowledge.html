@@ -41,6 +41,7 @@
   .good { color: #4a6741; } .bad { color: #b84f2d; }
   figure { margin: 20px 0; }
   figure img, figure video { width: 100%; border: 1px solid var(--line); border-radius: 8px; background: #fff; display: block; }
+  figure.small { max-width: 520px; margin-left: auto; margin-right: auto; }
   figcaption { font-size: 14px; color: var(--soft); margin-top: 6px; text-align: center; }
   .iter { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
   @media (max-width: 600px) { .iter { grid-template-columns: 1fr; } }
@@ -146,8 +147,8 @@
   <h2>Low &amp; Mid-Fidelity Prototyping</h2>
   <h3>Low fidelity: two storyboards</h3>
   <p>I started with a Hollywood storyboard (the story around the feature) and an interface storyboard (the screens). Feature flow: <strong>personal connection → MC question + confidence → open-ended question → sandwich feedback → teacher dashboard</strong>.</p>
-  <figure><img src="socrative/hollywood-storyboard.png" alt="Hollywood storyboard" onerror="this.closest('figure').style.display='none'"><figcaption>Hollywood storyboard</figcaption></figure>
-  <figure><img src="socrative/interface-storyboard.png" alt="Interface storyboard" onerror="this.closest('figure').style.display='none'"><figcaption>Interface storyboard</figcaption></figure>
+  <figure class="small"><img src="socrative/hollywood-storyboard.png" alt="Hollywood storyboard" onerror="this.closest('figure').style.display='none'"><figcaption>Hollywood storyboard</figcaption></figure>
+  <figure class="small"><img src="socrative/interface-storyboard.png" alt="Interface storyboard" onerror="this.closest('figure').style.display='none'"><figcaption>Interface storyboard</figcaption></figure>
   <p class="good">What worked</p>
   <ul><li>The personal-connection question.</li><li>Three questions is a good length.</li><li>Connection + MC + open-ended covers different kinds of knowledge.</li></ul>
   <p class="bad">What I changed</p>
