@@ -62,9 +62,9 @@
 <header class="hero">
   <p class="eyebrow">CS 4660/6460 Educational Technology</p>
   <h1>Socrative: Prior Knowledge Check</h1>
-  <p>A short quiz before a lesson that shows teachers what students already know, and which of those ideas are wrong.</p>
+  <p>A short quiz before a teacher's lesson to find knowledge gaps and misconceptions.</p>
   <div class="facts">
-    <div><b>Feature</b>Prior Knowledge</div>
+    <div><b>Feature</b>Prior Knowledge Quiz</div>
     <div><b>Theorist</b>Piaget</div>
   </div>
   <div class="links">
@@ -76,59 +76,51 @@
 
 <section id="background">
   <h2>Background &amp; Pain Points</h2>
-  <p>Socrative is a tool teachers use to run quizzes, polls, and other activities in class. Students just join with a room name, so there's no account to set up, and everyone I talked to said it was clean and easy to use.</p>
-  <p>Its main strength is that teachers see answers come in live. They can tell who's struggling and change what they're doing in the moment. Answers are graded automatically, students get instant feedback, and teachers get reports on how the class did.</p>
-  <p>The people using it are students answering the questions and teachers who use the results to plan what to teach next. I focused on prior knowledge, which means what students already know before a lesson starts.</p>
-  <p>Students never walk in knowing nothing. But what they know might be only part of the picture, or it might be wrong, and Socrative doesn't really do anything with that. The problems I noticed:</p>
-  <ul>
-    <li>Nothing prompts students to connect a new topic to something they already know.</li>
-    <li>A teacher can't tell whether a student is missing knowledge or believes something wrong, even though each needs a different response.</li>
-    <li>Feedback is a one-way thing. Students can't learn from it or take another shot at their answer.</li>
-  </ul>
-</section>
+  <p>Socrative is a tool teachers use to run quizzes, polls, exit quizzes, and other activities in class. Students join with a room name that is set up.</p>
+  <p>Its main strength is that teachers see answers come in live giving them a picture of where students in their class stand when it comes to the material. The answers of students can get graded automatically, and the students are also able to get instant feedback. There are also ways for the teacher to get reports on how the entire class did in different statistical numbers or representations.</p>
+  <p>The people using it are students answering the questions and teachers who use the results to plan what to teach next. My focus was prior knowledge, which is the concept of having a little bit of background knowledge or ideas about a certain topic before learning about it formally. I wanted to see how prior knowledge can play a part in the learning process that Socratic implements.</p>
+  <p> The thing about prior knowledge is that either there could be gaps in a student's knowledge about a topic, or there can be misconceptions (where they think they know something, but actually it could be an idea that's applied in the wrong context). It's very important to identify if the student's prior knowledge consists of knowledge gaps or misconceptions and address those appropriately. After exploring Socratic myself, I noticed that there weren't many features or an intention to complete this goal for assessing the prior knowledge and differentiating between knowledge gaps and misconceptions. Here are a few problems I noticed: </p>
 
+<ul>
+  <li>Students are not prompted to connect new topics to what they already know.</li>
+  <li>Teachers cannot easily distinguish between knowledge gaps and misconceptions, even though each requires a different approach.</li>
+  <li>Students have limited opportunities to learn from feedback and revise their answers.</li>
+</ul>
+</section>
 <section id="research">
   <h2>UX Research</h2>
-  <h3>Contextual inquiry</h3>
-  <p>I started by interviewing three college students about how they use Socrative and other quiz tools, then showed them my storyboards. <a href="https://drive.google.com/file/d/17EwO0D647ROkRtyb6JITaBqGp7aExEtA/view?usp=sharing" target="_blank" rel="noopener">Watch the interview video</a>.</p>
-  <ul>
-    <li>User 1 had used Socrative and liked it for assessment, but the feedback came at the end so it didn't really stick. She liked open-ended questions because they make you see for yourself what you don't know. She suggested every topic get one factual and one conceptual question, since they measure different things.</li>
-    <li>User 2 uses Anki and Quizlet Live. She said small mistakes on timed quizzes get marked wrong even when she understood the material, and she had no way to explain her thinking. She liked the confidence ratings in Anki, and wanted to be able to study with these quizzes later.</li>
-    <li>User 3 uses Kahoot and wished it had open-ended questions. He thought three questions was enough and any more would be overwhelming.</li>
-  </ul>
-  <p>From the interviews I took away that feedback should come right away, students need a way to explain their reasoning, confidence ratings are useful, the quiz should stay short, and it works best before a topic starts.</p>
-  <h3>Affinity diagram</h3>
-  <p>This is the affinity diagram. It has four themes: limited learning support, surface-level learning, motivation, and accessibility. My feature fits under limited learning support, where students said they &ldquo;didn't understand what they got wrong.&rdquo;</p>
-  <figure><img src="socrative/affinity-diagram.png" alt="Affinity diagram" onerror="this.closest('figure').style.display='none'"><figcaption>Affinity diagram</figcaption></figure>
-</section>
 
+  <h3>Contextual Inquiry</h3>
+  <p>I interviewed three college students to better understand their experiences with Socrative and other quiz platforms. I also showed them my initial storyboards to get feedback on my proposed features.
+    <a href="https://drive.google.com/file/d/17EwO0D647ROkRtyb6JITaBqGp7aExEtA/view?usp=sharing" target="_blank" rel="noopener">Watch the interview video</a>.
+  </p>
+
+  <ul>
+    <li>User 1 had used Socrative and liked it as an assessment tool. However, she felt that receiving feedback at the end made it harder to remember her mistakes. She liked open-ended questions because they helped her recognize what she didn't know.</li>
+    <li>User 2 uses Anki and Quizlet Live. She mentioned that small mistakes on timed quizzes could cause her to lose points even when she understood the material. She found it frustrating that she couldn't explain her reasoning. She also liked the confidence ratings in Anki.</li>
+    <li>User 3 uses Kahoot and wished it included more open-ended questions. He felt that three questions were enough for a prior knowledge assessment and that adding more could make the activity overwhelming.</li>
+  </ul>
+
+  <p>Based on these interviews, I decided to keep the prior knowledge assessment short and include confidence ratings, open-ended questions, and immediate feedback. I also decided that the activity should take place before a new topic is introduced so teachers can use the results to plan their lesson.</p>
+
+  <h3>Affinity Diagram</h3>
+  <p>As a group, we organized our user research findings into four common themes: limited learning support, surface-level learning, motivation, and accessibility. My feature mainly addresses the first two themes, as students expressed difficulty understanding what they got wrong and recognizing gaps in their knowledge.</p>
+
+  <figure>
+    <img src="socrative/affinity-diagram.png" alt="Affinity diagram" onerror="this.closest('figure').style.display='none'">
+    <figcaption>Group affinity diagram based on user research</figcaption>
+  </figure>
+</section>
 <section id="inspirations">
   <h2>Design Inspirations</h2>
-  <p>I based the feature on Piaget's constructivism. Students have schemas, which are the frameworks for what they already know. They assimilate new information that fits and accommodate when it conflicts with what they believe. This is how it shaped the design:</p>
+  <p>The main learning theory that influenced my design was Piaget's constructivism. According to Piaget, students have existing schemas, which are mental frameworks based on their previous knowledge and experiences. When new information fits their existing understanding, they assimilate it. When it challenges what they believe, they accommodate by changing their understanding. I applied these concepts to my design in the following ways:</p>
   <ul>
-    <li>The quiz starts with a personal-connection question to activate what students already know.</li>
-    <li>From Mayer and Nielsen, I used one step per screen with a progress bar, and kept the question and the explanation on the same screen.</li>
+    <li>The quiz starts with a personal connection question to help students recall what they already know and activate their existing schemas.</li>
+    <li>I included a multiple-choice question to assess factual knowledge and an open-ended question to understand students' reasoning. Both include confidence ratings to help distinguish knowledge gaps from potential misconceptions.</li>
+    <li>The feedback explains what students understood correctly and what they should reconsider. Students then have a chance to revise their answers, encouraging accommodation rather than simply memorizing the correct answer.</li>
+    <li>Based on Mayer's segmenting principle, I divided the activity into smaller steps to avoid overwhelming students.</li>
+    <li>I also applied Nielsen's usability heuristics by adding a progress bar, clear instructions, and consistent navigation. Students can view their original answer and feedback while revising, so they don't have to remember information from previous screens.</li>
   </ul>
-
-  <h3>Two types of knowledge, two kinds of questions</h3>
-  <p>The quiz assesses two types of knowledge, and each gets its own kind of question:</p>
-  <ul>
-    <li><strong>Factual knowledge</strong> is assessed with a multiple-choice question. It checks whether students know the basic facts, and whether they have a misconception about them.</li>
-    <li><strong>Conceptual knowledge</strong> is assessed with an open-ended question where students explain their reasoning. This shows how deep their understanding is, and it can reveal misconceptions that a multiple-choice question would miss.</li>
-  </ul>
-  <p>Both questions come with a confidence rating. A confident wrong answer points to a misconception, while an unsure one points to a gap.</p>
-
-  <h3>Sandwich feedback</h3>
-  <p>After the conceptual question, students get sandwich feedback:</p>
-  <ul>
-    <li>It starts with what they understood correctly.</li>
-    <li>It then challenges what they got wrong, using a counterexample, under &ldquo;what to reconsider&rdquo;.</li>
-    <li>It ends by encouraging them to rethink and revise their answer, and points them to learning resources to dive deeper.</li>
-  </ul>
-  <p>The revise step is where accommodation happens, since students have to change their understanding instead of just reading the right answer. On the revise screen students see their original response next to a text box so they can rewrite it.</p>
-
-  <h3>Teacher dashboard</h3>
-  <p>Before the lesson, teachers see each student's factual answer, confidence, and written explanation, grouped as strong understanding, incomplete understanding, or possible misconception. A common-misconceptions section highlights what is worth discussing with the whole class, and "View response" lets teachers compare a student's original and revised answers. From Gestalt similarity and visual hierarchy, similar students are grouped with a summary on top, and categories use text labels instead of color alone. There is also a black-and-white inclusive version of the quiz.</p>
 </section>
 
 <section id="prototyping">
@@ -154,20 +146,23 @@
   <h2>User Testing &amp; Final Prototype</h2>
 
   <h3>Iteration 3: First high-fi</h3>
-  <p>I moved the design into Figma (<a href="https://www.figma.com/design/mL3QFavbenEtIgdEpwSwPp/Prior-Knowledge-Figma-0?node-id=0-1&amp;t=2Z3yjHm3ghcfuMFr-0" target="_blank" rel="noopener">first high-fi iteration</a>). I had users go through it and also took feedback from the course TAs.</p>
-  <p><strong>Feedback:</strong> Users wanted feedback on the multiple-choice answer too, a pointer to which resource to read, and hints that don't give the answer away. They said it was hard to leave the quiz and needed a home button to navigate back, the feedback page should be more engaging, and it didn't completely feel like Socrative. The TAs said the features didn't feel like one product, and asked how the system would tell a knowledge gap from a misconception.</p>
-  <p><strong>What I learned:</strong> Feedback needs to guide students toward the answer instead of giving it away, users need an easy way out of the flow, and the design has to look like the product it belongs to. The teacher side also needs a clear rule for separating a knowledge gap from a misconception.</p>
-  <p><strong>What I changed:</strong> I made the feedback more personalized and the hints more guiding. I added a progress bar, an intro screen explaining what to expect, and clearer confidence options. I added a Socrative launch page and matched its logo, colors, and layout. I also built the teacher dashboard, which groups students into strong understanding, incomplete understanding, or possible misconception based on their answers and confidence. A wrong answer with high confidence gets flagged as a possible misconception.</p>
+  <p>I moved to Figma and added a progress bar, an intro screen explaining what to expect, and clearer confidence options (<a href="https://www.figma.com/design/mL3QFavbenEtIgdEpwSwPp/Prior-Knowledge-Figma-0?node-id=0-1&amp;t=2Z3yjHm3ghcfuMFr-0" target="_blank" rel="noopener">first high-fi iteration</a>). I had users go through it and gave them a chance to react and comment.</p>
+  <p><strong>Feedback:</strong> Users said knowing how long it would take made it less stressful, and they liked seeing how much was left. The confidence options were easy to understand, and the feedback showed what they understood and not only what they got wrong. They wanted feedback on the multiple-choice answer too, a pointer to which resource to read, and hints that don't give the answer away.</p>
+  <p><strong>What I learned:</strong> Small orientation details, like length and progress, make a quiz feel less stressful. Feedback also needs to guide students toward the answer instead of giving it away.</p>
+  <p><strong>What I changed:</strong> I made the feedback more personalized and the hints more guiding.</p>
 
   <h3>Iteration 4: Final prototype</h3>
-  <p>The final prototype puts these changes together, including the progress bar and intro screen. Testers said knowing how long it would take made it less stressful, and they liked seeing how much was left. The confidence options were easy to understand, and the feedback showed what they understood and not only what they got wrong. The only small notes were that one screen had a lot of text and that one tester tried typing into an answer box that isn't functional in the prototype.</p>
+  <p>For the final round I had users go through the full prototype, including the teacher dashboard, and I also took feedback from the course TAs.</p>
+  <p><strong>Feedback:</strong> They asked how the system would tell a knowledge gap from a misconception
+  <p><strong>What I learned:</strong> The feature has to work as part of the whole platform, and the teacher dashboard needs a clear rule for separating a knowledge gap from a misconception.</p>
+  <p><strong>What I changed:</strong> I added a Socrative launch page and matched its logo, colors, and layout. I built the teacher dashboard, which groups students into strong understanding, incomplete understanding, or possible misconception based on their answers and confidence. A wrong answer with high confidence gets flagged as a possible misconception.</p>
   <figure><video controls preload="metadata" src="socrative/hifiprotoype.mp4" onerror="this.closest('figure').style.display='none'"></video><figcaption>Final prototype</figcaption></figure>
   <div class="links" style="justify-content:flex-start">
     <a class="btn" href="https://www.figma.com/proto/4pDbtlfx5TLGc4MhVM8cNQ/Full-Figma-0-Design?node-id=2250-508&amp;t=N55zv63Pv2u9vKb8-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=2250%3A508&amp;show-proto-sidebar=1" target="_blank" rel="noopener"><i class="fas fa-play"></i> Try the prototype</a>
   </div>
 
   <h3>Next steps</h3>
-  <p>If I had more time, I'd involve teachers and test the dashboard to see whether it actually helps them identify misconceptions and knowledge gaps.</p>
+  <p>If I had more time for this project, I'd want to involve teachers and test the dashboard to see if it actually helps them identify misconceptions and knowledge gaps in their students' amswers.</p>
 </section>
 
 </main>
